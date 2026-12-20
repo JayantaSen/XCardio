@@ -1,2 +1,0 @@
-results_leakage_controlled/*.csv filter=lfs diff=lfs merge=lfs -text
-results_leakage_controlled/*.png filter=lfs diff=lfs merge=lfs -text
